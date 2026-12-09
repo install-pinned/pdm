@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install pdm from PyPI
-        uses: install-pinned/pdm@7e75e188852c4d3c30a84683d94ef128739ea6e1  # 2.29.8
+        uses: install-pinned/pdm@0026ea3aee66ba987b20ecf6a6e73594532eef3f  # 2.29.8
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
